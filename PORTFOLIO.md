@@ -2,3 +2,5 @@
 ## Lina Lucia Berrone Lanza
 
 ## Sobre Mí
+
+## Habilidades Técnicas
